@@ -1,6 +1,6 @@
 import React, { useState, useMemo, useEffect } from 'react';
 import { ViewType, HealthSignals, FinancialData, LaborMetrics, ExpenseReceipt, UserRole, PersonalSurvey, PendingBill } from './types';
-import { Sidebar } from './components/Sidebar';
+import { Sidebar } from './components/Sidebar.tsx';
 import { Dashboard } from './components/Dashboard';
 import { VarianceAnalysis } from './components/VarianceAnalysis';
 import { LaborEfficiency } from './components/LaborEfficiency';
